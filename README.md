@@ -194,9 +194,7 @@ Identify potential clients for:
    - Reduce search frequency
    - Upgrade SerpAPI plan
 
-## 📄 License
 
-This project is open-source and available under the MIT License.
 
 ## 🤝 Contributing
 
